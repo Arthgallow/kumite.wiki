@@ -1,0 +1,1 @@
+![](https://github.com/Arthgallow/kaasd/blob/main/images/db%20schema.png?raw=true)
