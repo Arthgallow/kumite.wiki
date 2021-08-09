@@ -18,9 +18,11 @@ Kumite is a social media app to help users find, signup for, attend, and organiz
   * Non logged in users will be able to see the comments but not make a new comment. 
 
 ***
-#4. Followers
+# 4. Followers
 - Logged in users with the appropriate credentials can follow and unfollow users
 -Users will be able to see all the followers and followed of another user
+
+***
 # 5. Locations
 - Logged in users with the appropriate credentials can add, delete, and edit locations
 - Users will be able to see all the locations. 
