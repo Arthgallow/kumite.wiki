@@ -13,25 +13,27 @@ Kumite is a social media app to help users find, signup for, attend, and organiz
 - Users will be able to log into the app hosted on Heroku 
 
 ***
-# 3 Locations
-- Logged in users with the appropriate credentials can add, delete, and edit locations
-- Users will be able to see all the locations. 
-
-***
-
-# 4. Comments
+# 3. Comments
 - Logged in users will be able to comment of fights, fighters, locations, other comments, and other users. 
   * Non logged in users will be able to see the comments but not make a new comment. 
 
 ***
-# 5. User Page
+#4. Followers
+- Logged in users with the appropriate credentials can follow and unfollow users
+-Users will be able to see all the followers and followed of another user
+# 5. Locations
+- Logged in users with the appropriate credentials can add, delete, and edit locations
+- Users will be able to see all the locations. 
+
+***
+# 6. User Page
 - Logged in users will be able to see the user pages of other users.
  * Users logged as fighters will have special pages showing their stats.  
 
 ***
 
 
-# 6. Fight CRUD
+# 7. Fight CRUD
 - Logged in users with the appropriate credentials can create fights.
   * Promotors can create fights with new locations and offer them to two fighters.
   * Fighters can create fights from previous locations and challenge other fighters. 
@@ -39,10 +41,10 @@ Kumite is a social media app to help users find, signup for, attend, and organiz
 
 ***
 
-# 7. Images
+# 8. Images
 - Logged in users can add, delete images to users, locations, comments.
 
-# 8. Production README
+# 9. Production README
 - Brief explanation of what the app is and does.
 - Technologies used
 - Link to live site
